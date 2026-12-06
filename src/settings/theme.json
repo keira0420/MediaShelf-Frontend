@@ -1,0 +1,45 @@
+{
+    "darkMode": false,
+    "themeColor": "#38bdf8",
+    "otherColor": {
+        "info": "#0ea5e9",
+        "success": "#52c41a",
+        "warning": "#faad14",
+        "error": "#f5222d"
+    },
+    "isCustomizeInfoColor": false,
+    "fixedHeaderAndTab": true,
+    "showReload": true,
+    "header": {
+        "height": 56,
+        "crumb": {
+            "visible": true,
+            "showIcon": true
+        }
+    },
+    "tab": {
+        "visible": true,
+        "height": 44,
+        "mode": "chrome",
+        "modeList": [
+            { "value": "chrome", "label": "谷歌风格" },
+            { "value": "button", "label": "按钮风格" }
+        ],
+        "isCache": true
+    },
+    "sider": {
+        "width": 200
+    },
+    "page": {
+        "animate": true,
+        "animateMode": "fade-slide",
+        "animateModeList": [
+            { "value": "fade-slide", "label": "滑动" },
+            { "value": "fade", "label": "消退" },
+            { "value": "fade-bottom", "label": "底部消退" },
+            { "value": "fade-scale", "label": "缩放消退" },
+            { "value": "zoom-fade", "label": "渐变" },
+            { "value": "zoom-out", "label": "闪现" }
+        ]
+    }
+}

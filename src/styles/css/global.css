@@ -1,0 +1,14 @@
+@import './transition.css';
+@import './theme.css';
+@import './scrollbar.css';
+
+html, body, #app {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    background: var(--mc-page-bg);
+    color: var(--mc-text);
+    transition: background 0.3s ease, color 0.3s ease;
+}

@@ -1,0 +1,97 @@
+:root {
+    --mc-scrollbar-size: 8px;
+    --mc-scrollbar-thumb: rgba(139, 161, 191, 0.408);
+    --mc-scrollbar-thumb-hover: rgba(71, 85, 105, 0.414);
+    --mc-scrollbar-rail: rgba(148, 163, 184, 0);
+    --mc-scrollbar-rail-hover: rgba(148, 163, 184, 0);
+    --mc-scrollbar-radius: 999px;
+    --mc-scrollbar-min-thumb: 48px;
+}
+
+* {
+    scrollbar-color: var(--mc-scrollbar-thumb) transparent;
+    scrollbar-width: thin;
+}
+
+::-webkit-scrollbar {
+    width: var(--mc-scrollbar-size);
+    height: var(--mc-scrollbar-size);
+}
+
+::-webkit-scrollbar-thumb {
+    min-height: var(--mc-scrollbar-min-thumb);
+    background-color: var(--mc-scrollbar-thumb);
+    border-radius: var(--mc-scrollbar-radius);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: var(--mc-scrollbar-thumb-hover);
+}
+
+::-webkit-scrollbar-track,
+::-webkit-scrollbar-track-piece {
+    background-color: transparent;
+    border-radius: var(--mc-scrollbar-radius);
+}
+
+.n-scrollbar {
+    position: relative;
+    --n-scrollbar-width: var(--mc-scrollbar-size) !important;
+    --n-scrollbar-height: var(--mc-scrollbar-size) !important;
+    --n-scrollbar-border-radius: var(--mc-scrollbar-radius) !important;
+    --n-scrollbar-color: var(--mc-scrollbar-thumb) !important;
+    --n-scrollbar-color-hover: var(--mc-scrollbar-thumb-hover) !important;
+    --n-scrollbar-rail-color: var(--mc-scrollbar-rail) !important;
+}
+
+.n-scrollbar .n-scrollbar-rail {
+    display: block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    z-index: 5 !important;
+    pointer-events: auto;
+}
+
+.n-scrollbar .n-scrollbar-rail:hover {
+    background: var(--mc-scrollbar-rail-hover) !important;
+}
+
+.n-scrollbar .n-scrollbar-rail--vertical {
+    top: 4px !important;
+    right: 3px !important;
+    bottom: 4px !important;
+    width: var(--mc-scrollbar-size) !important;
+    border-radius: var(--mc-scrollbar-radius) !important;
+    background: var(--mc-scrollbar-rail) !important;
+}
+
+.n-scrollbar .n-scrollbar-rail--horizontal {
+    right: 4px !important;
+    bottom: 3px !important;
+    left: 4px !important;
+    height: var(--mc-scrollbar-size) !important;
+    border-radius: var(--mc-scrollbar-radius) !important;
+    background: var(--mc-scrollbar-rail) !important;
+}
+
+.n-scrollbar .n-scrollbar-rail__scrollbar,
+.n-scrollbar .n-scrollbar-thumb {
+    display: block !important;
+    border-radius: var(--mc-scrollbar-radius) !important;
+    background: var(--mc-scrollbar-thumb) !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+.n-scrollbar .n-scrollbar-rail--vertical>.n-scrollbar-rail__scrollbar {
+    min-height: var(--mc-scrollbar-min-thumb);
+}
+
+.n-scrollbar .n-scrollbar-rail--horizontal>.n-scrollbar-rail__scrollbar {
+    min-width: var(--mc-scrollbar-min-thumb);
+}
+
+.n-scrollbar .n-scrollbar-rail__scrollbar:hover,
+.n-scrollbar .n-scrollbar-thumb:hover {
+    background: var(--mc-scrollbar-thumb-hover) !important;
+}

@@ -1,0 +1,179 @@
+/* =========================================================================
+   Media-Center 双主题 Token 系统
+   玻璃拟态视觉：面板 / 描边 / 顶部内高光 / 文字 / 阴影 / 强调色
+   浅色（:root） + 深色（.dark）两套
+   ========================================================================= */
+
+:root {
+    /* 页面背景（content 区域底色） */
+    --mc-page-bg: #eef3f8;
+    /* 外壳渐变背景（包裹面板的容器） */
+    --mc-shell-bg: linear-gradient(118deg, rgba(255, 255, 255, 0.92), rgba(248, 250, 252, 0.82) 52%, rgba(241, 245, 249, 0.72));
+    /* 玻璃面板 */
+    --mc-panel-bg: rgba(255, 255, 255, 0.74);
+    --mc-panel-bg-hover: rgba(241, 245, 249, 0.92);
+    --mc-panel-bg-active: rgba(2, 132, 199, 0.10);
+    /* 不透明面板（浮层 / 弹窗 / 下拉，用于必须遮挡后续内容的场景） */
+    --mc-panel-bg-solid: #ffffff;
+    /* 卡片 */
+    --mc-card-bg: rgba(255, 255, 255, 0.82);
+    --mc-card-bg-hover: rgba(248, 250, 252, 0.95);
+    /* 描边 */
+    --mc-border: rgba(15, 23, 42, 0.10);
+    --mc-border-strong: rgba(15, 23, 42, 0.18);
+    --mc-border-active: rgba(2, 132, 199, 0.55);
+    /* 顶部内高光 */
+    --mc-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+    /* 文字 */
+    --mc-text: #0f172a;
+    --mc-text-secondary: rgba(15, 23, 42, 0.62);
+    --mc-text-muted: rgba(15, 23, 42, 0.42);
+    /* 阴影 */
+    --mc-shadow: 0 10px 30px rgba(15, 23, 42, 0.10);
+    --mc-shadow-strong: 0 18px 44px rgba(15, 23, 42, 0.16);
+    /* 布局组件方向性阴影 */
+    --mc-shadow-sider: 8px 0 24px -10px rgba(15, 23, 42, 0.10);
+    --mc-shadow-tab: 0 6px 18px -6px rgba(15, 23, 42, 0.08);
+    /* 强调色 */
+    --mc-accent: #0284c7;
+    --mc-accent-hover: #0ea5e9;
+    --mc-accent-soft: rgba(2, 132, 199, 0.12);
+    /* 模糊与圆角 */
+    --mc-blur: 10px;
+    --mc-radius: 14px;
+    --mc-radius-sm: 10px;
+    /* 顶部栏 / 侧边栏 / 多页签 / 底部菜单 */
+    --mc-header-bg: rgba(255, 255, 255, 0.78);
+    --mc-sider-bg: rgba(255, 255, 255, 0.72);
+    --mc-tab-bg: rgba(255, 255, 255, 0.78);
+    /* 多页签悬浮 / 激活背景（黑系，对比浅底） */
+    --mc-tab-hover-bg: rgba(15, 23, 42, 0.10);
+    --mc-tab-active-bg: rgba(15, 23, 42, 0.18);
+    /* ChromeTab SVG 填充基色 + 透明度（避免子 SVG 重叠区域叠加变深） */
+    --mc-tab-tint: #0f172a;
+    --mc-tab-hover-opacity: 0.10;
+    --mc-tab-active-opacity: 0.18;
+    --mc-bottomnav-bg: rgba(255, 255, 255, 0.86);
+}
+
+.dark {
+    --mc-page-bg: #070b14;
+    --mc-shell-bg: linear-gradient(118deg, rgba(8, 13, 25, 0.94), rgba(12, 19, 33, 0.78) 52%, rgba(16, 22, 36, 0.68));
+    --mc-panel-bg: rgba(30, 39, 60, 0.64);
+    --mc-panel-bg-hover: rgba(18, 32, 57, 0.82);
+    --mc-panel-bg-active: rgba(56, 189, 248, 0.12);
+    /* 不透明面板（浮层 / 弹窗 / 下拉，用于必须遮挡后续内容的场景） */
+    --mc-panel-bg-solid: #1e273c;
+    --mc-card-bg: rgba(16, 25, 42, 0.68);
+    --mc-card-bg-hover: rgba(18, 32, 57, 0.82);
+    --mc-border: rgba(255, 255, 255, 0.22);
+    --mc-border-strong: rgba(255, 255, 255, 0.32);
+    --mc-border-active: rgba(56, 189, 248, 0.5);
+    --mc-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    --mc-text: #f8fafc;
+    --mc-text-secondary: rgba(255, 255, 255, 0.7);
+    --mc-text-muted: rgba(255, 255, 255, 0.45);
+    --mc-shadow: 0 14px 34px rgba(0, 0, 0, 0.24);
+    --mc-shadow-strong: 0 22px 50px rgba(0, 0, 0, 0.38);
+    --mc-shadow-sider: 8px 0 24px -10px rgba(0, 0, 0, 0.5);
+    --mc-shadow-tab: 0 6px 14px -6px rgba(0, 0, 0, 0.45);
+    --mc-accent: #38bdf8;
+    --mc-accent-hover: #7dd3fc;
+    --mc-accent-soft: rgba(56, 189, 248, 0.12);
+    --mc-blur: 9px;
+    --mc-radius: 14px;
+    --mc-radius-sm: 10px;
+    --mc-header-bg: rgba(18, 25, 42, 0.72);
+    --mc-sider-bg: rgba(16, 22, 38, 0.72);
+    --mc-tab-bg: rgba(18, 25, 42, 0.72);
+    /* 多页签悬浮 / 激活背景（白系，对比深底） */
+    --mc-tab-hover-bg: rgba(255, 255, 255, 0.10);
+    --mc-tab-active-bg: rgba(255, 255, 255, 0.20);
+    /* ChromeTab SVG 填充基色 + 透明度（避免子 SVG 重叠区域叠加变深） */
+    --mc-tab-tint: #ffffff;
+    --mc-tab-hover-opacity: 0.10;
+    --mc-tab-active-opacity: 0.20;
+    --mc-bottomnav-bg: rgba(14, 20, 36, 0.88);
+}
+
+/* =========================================================================
+   通用玻璃拟态工具类（全局，供各组件复用）
+   ========================================================================= */
+
+/* 玻璃面板：半透明 + 模糊 + 描边 + 顶部内高光 */
+.mc-glass {
+    background: var(--mc-panel-bg);
+    backdrop-filter: blur(var(--mc-blur));
+    -webkit-backdrop-filter: blur(var(--mc-blur));
+    border: 1px solid var(--mc-border);
+    box-shadow: var(--mc-highlight), var(--mc-shadow);
+    border-radius: var(--mc-radius);
+}
+
+/* 可交互玻璃项（卡片/菜单项）：悬浮缩放与描边变色、点击微缩 */
+.mc-glass-interactive {
+    background: var(--mc-card-bg);
+    border: 1px solid var(--mc-border);
+    border-radius: var(--mc-radius-sm);
+    transition: background 0.2s ease, transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+}
+
+.mc-glass-interactive:hover {
+    background: var(--mc-card-bg-hover);
+    border-color: var(--mc-border-active);
+    transform: scale(1.01);
+    box-shadow: var(--mc-shadow);
+}
+
+.mc-glass-interactive:active {
+    transform: scale(0.998);
+}
+
+.mc-glass-interactive.is-active {
+    background: var(--mc-panel-bg-active);
+    border-color: var(--mc-border-active);
+}
+
+/* 强调色圆角按钮（小图标按钮） */
+.mc-icon-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    color: var(--mc-text-secondary);
+    background: transparent;
+    border: 1px solid transparent;
+    transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+    cursor: pointer;
+}
+
+.mc-icon-btn:hover {
+    color: var(--mc-accent);
+    background: var(--mc-accent-soft);
+    border-color: var(--mc-border-active);
+}
+
+.mc-icon-btn:active {
+    transform: scale(0.94);
+}
+
+/* 文本辅助 */
+.mc-text {
+    color: var(--mc-text);
+}
+
+.mc-text-secondary {
+    color: var(--mc-text-secondary);
+}
+
+.mc-text-muted {
+    color: var(--mc-text-muted);
+}
+
+/* 过渡基类 */
+.mc-transition {
+    transition: all 0.2s ease;
+}
